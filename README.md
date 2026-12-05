@@ -1,6 +1,6 @@
 # A10 – Cross-Platform Mobile Applications: Android and iOS
 
-Vistula University, Team Project IT. Basic track (grade 3.0). Study Tasks is a worked design for a shared Flutter client, Java REST service, and SQL database. The presentation and its examples are in English. The speaker notes carry a complete narration script of about 6,900 words, which runs about 46 minutes at a normal narration pace. The required minimum for the recording is 40 minutes.
+Vistula University, Team Project IT. Basic track (grade 3.0). Study Tasks is a worked design for a shared Flutter client, Java REST service, and SQL database. The presentation and its examples are in English. The speaker notes carry a complete narration script of about 6,900 words, and the recording of that script runs 00:43:09. The required minimum is 40 minutes.
 
 ## Authors and planned presenter contributions
 
@@ -24,15 +24,15 @@ Vistula University, Team Project IT. Basic track (grade 3.0). Study Tasks is a w
 
 | Section | Slides | Start | End |
 | --- | --- | --- | --- |
-| Opening | 1 | 00:00:00 | 00:01:35 |
-| Foundation | 2–6 | 00:01:35 | 00:09:40 |
-| Architecture | 7–12 | 00:09:40 | 00:19:41 |
-| Verification | 13–17 | 00:19:41 | 00:28:23 |
-| Release | 18–21 | 00:28:23 | 00:35:08 |
-| Worked examples | 22–26 | 00:35:08 | 00:44:32 |
-| References | 27 | 00:44:32 | 00:46:03 |
+| Opening | 1 | 00:00:00 | 00:01:31 |
+| Foundation | 2–6 | 00:01:31 | 00:09:11 |
+| Architecture | 7–12 | 00:09:11 | 00:18:33 |
+| Verification | 13–17 | 00:18:33 | 00:26:25 |
+| Release | 18–21 | 00:26:25 | 00:32:45 |
+| Worked examples | 22–26 | 00:32:45 | 00:41:32 |
+| References | 27 | 00:41:32 | 00:43:09 |
 
-Open `presentation.pptx` in PowerPoint Presenter View. Each slide has the assigned speaker, start time, spoken text, walkthrough prompts and references. The timestamps follow the narration script at about 150 words per minute and are estimates until the recording is produced. The on-screen walkthrough prompts in each slide's notes describe a live delivery and are not part of the narration timeline.
+Open `presentation.pptx` in PowerPoint Presenter View. Each slide has the assigned speaker, start time, spoken text, walkthrough prompts and references. The timestamps are measured from the recording, which runs 00:43:09 in total. The on-screen walkthrough prompts in each slide's notes describe a live delivery and are not part of the narration timeline.
 
 ### Supporting materials
 - [Architecture and request flow](architecture.md)
