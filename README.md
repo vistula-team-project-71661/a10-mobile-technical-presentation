@@ -1,13 +1,13 @@
 # A10 – Cross-Platform Mobile Applications: Android and iOS
 
-Vistula University, Team Project IT. Basic track (grade 3.0). Study Tasks is a worked design for a shared Flutter client, Java REST service, and SQL database. The presentation and its examples are in English. The narration and walkthrough plan is 64 minutes. The actual recording must run for at least 40 minutes.
+Vistula University, Team Project IT. Basic track (grade 3.0). Study Tasks is a worked design for a shared Flutter client, Java REST service, and SQL database. The presentation and its examples are in English. The speaker notes carry a complete narration script of about 6,900 words, which runs about 46 minutes at a normal narration pace. The required minimum for the recording is 40 minutes.
 
 ## Authors and planned presenter contributions
 
 | Student | ID | GitHub | Assigned presentation work |
 | --- | --- | --- | --- |
 | Denys Rybka | 71661 | [vistula-team-project-71661](https://github.com/vistula-team-project-71661) | Flutter foundations, API architecture, SQL, successful edit and restart walkthroughs |
-| Kateryna Kalyna | 72354 | Pending | Lifecycle, errors, mobile testing, signing and store release, timeout and build exercises |
+| Kateryna Kalyna | 72354 | [vistula-team-project-72354](https://github.com/vistula-team-project-72354) | Lifecycle, errors, mobile testing, signing and store release, timeout and build exercises |
 
 ## Submission links
 - [GitHub repository](https://github.com/vistula-team-project-71661/a10-mobile-technical-presentation)
@@ -22,17 +22,17 @@ Vistula University, Team Project IT. Basic track (grade 3.0). Study Tasks is a w
 
 ## Contents and outline
 
-| Section | Slides | Planned start | Planned end |
+| Section | Slides | Start | End |
 | --- | --- | --- | --- |
-| Opening | 1 | 00:00:00 | 00:01:00 |
-| Foundation | 2–6 | 00:01:00 | 00:12:00 |
-| Architecture | 7–12 | 00:12:00 | 00:27:00 |
-| Verification | 13–17 | 00:27:00 | 00:38:00 |
-| Release | 18–21 | 00:38:00 | 00:46:00 |
-| Worked examples | 22–26 | 00:46:00 | 01:03:00 |
-| References | 27 | 01:03:00 | 01:04:00 |
+| Opening | 1 | 00:00:00 | 00:01:35 |
+| Foundation | 2–6 | 00:01:35 | 00:09:40 |
+| Architecture | 7–12 | 00:09:40 | 00:19:41 |
+| Verification | 13–17 | 00:19:41 | 00:28:23 |
+| Release | 18–21 | 00:28:23 | 00:35:08 |
+| Worked examples | 22–26 | 00:35:08 | 00:44:32 |
+| References | 27 | 00:44:32 | 00:46:03 |
 
-Open `presentation.pptx` in PowerPoint Presenter View. Each slide has the assigned speaker, start time, spoken text, walkthrough prompts and references. The timestamps are rehearsal targets and include time for whiteboard traces and discussion.
+Open `presentation.pptx` in PowerPoint Presenter View. Each slide has the assigned speaker, start time, spoken text, walkthrough prompts and references. The timestamps follow the narration script at about 150 words per minute and are estimates until the recording is produced. The on-screen walkthrough prompts in each slide's notes describe a live delivery and are not part of the narration timeline.
 
 ### Supporting materials
 - [Architecture and request flow](architecture.md)
