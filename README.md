@@ -12,7 +12,7 @@ Vistula University, Team Project IT. Basic track (grade 3.0). Study Tasks is a w
 ## Submission links
 - [GitHub repository](https://github.com/vistula-team-project-71661/a10-mobile-technical-presentation)
 - [PowerPoint presentation (.pptx)](https://github.com/vistula-team-project-71661/a10-mobile-technical-presentation/blob/main/presentation.pptx)
-- YouTube recording — pending
+- [YouTube recording](https://www.youtube.com/watch?v=kyFTqjC0MVs)
 
 ## Learning objectives
 - Explain what Dart shares and what Android and iOS still own.
